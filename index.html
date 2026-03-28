@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="fill.css" />
+    <title>Flood Fill Algorithm</title>
+  </head>
+  <body>
+    <h1>Flood Fill</h1>
+
+    <div class="selection-options">
+      <label for="dropdown" class="grid-label">Choose a grid size: </label>
+      <select id="dropdown" name="dropdown">
+        <option value="1x1">1 x 1</option>
+        <option value="2x2">2 x 2</option>
+        <option value="3x3">3 x 3</option>
+        <option value="4x4">4 x 4</option>
+        <option value="5x5">5 x 5</option>
+        <option value="6x6" selected>6 x 6</option>
+        <option value="7x7">7 x 7</option>
+        <option value="8x8">8 x 8</option>
+        <option value="9x9">9 x 9</option>
+      </select>
+      <label for="row" class="row-text">Row: </label>
+      <input type="text" id="row" name="row" value="0">
+      <label for="row" class="column-text">Column: </label>
+      <input type="text" id="column" name="column" value="0">
+      <label for="replace">Replace value: </label>
+      <input type="text" id="replace" name="replace" value="5">
+    </div>
+
+    <div class="grid"></div>
+
+    <button id="reset">Reset</button>
+
+    <script src="presets.js"></script>
+    <script src="FloodFill.js"></script>
+    <script src="index.js"></script>
+  </body>
+</html>

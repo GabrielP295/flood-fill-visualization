@@ -1,0 +1,100 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: white;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 40px 20px;
+  gap: 32px;
+}
+
+h1 {
+  font-size: 1.5rem;
+}
+
+.selection-options {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.selection-options select,
+.selection-options input[type=text] {
+  border: 1px solid black;
+  padding: 4px;
+  font-size: 0.9rem;
+}
+.selection-options input[type=text] {
+  width: 60px;
+  text-align: center;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(var(--cols, 3), 1fr);
+  gap: 2px;
+  width: 300px;
+  height: 300px;
+}
+
+.cell {
+  border: 1px solid black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  cursor: pointer;
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
+}
+.cell[data-value="0"] {
+  background-color: #d0d0d0;
+}
+.cell[data-value="1"] {
+  background-color: #ff6b6b;
+}
+.cell[data-value="2"] {
+  background-color: #6bcb77;
+}
+.cell[data-value="3"] {
+  background-color: #4d96ff;
+}
+.cell[data-value="4"] {
+  background-color: #ffd93d;
+}
+.cell[data-value="5"] {
+  background-color: #00b894;
+}
+.cell[data-value="6"] {
+  background-color: #a29bfe;
+}
+.cell[data-value="7"] {
+  background-color: #fd79a8;
+}
+.cell[data-value="8"] {
+  background-color: #55efc4;
+}
+.cell[data-value="9"] {
+  background-color: #b2bec3;
+}
+.cell:hover {
+  filter: brightness(0.9);
+}
+.cell.cursor {
+  background-color: #333;
+  color: white;
+}
+
+#reset {
+  padding: 4px 10px;
+  font-size: 0.9rem;
+  cursor: pointer;
+}/*# sourceMappingURL=fill.css.map */

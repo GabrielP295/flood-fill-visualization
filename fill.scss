@@ -1,0 +1,103 @@
+// --- Value Colors ---
+$color-0: #d0d0d0;    // 0 - empty (grey)
+$color-1: #ff6b6b;    // 1 - red
+$color-2: #6bcb77;    // 2 - green
+$color-3: #4d96ff;    // 3 - blue
+$color-4: #ffd93d;    // 4 - yellow
+$color-5: #00b894;    // 5 - replace value (teal)
+$color-6: #a29bfe;    // 6 - purple
+$color-7: #fd79a8;    // 7 - pink
+$color-8: #55efc4;    // 8 - teal
+$color-9: #b2bec3;    // 9 - grey
+
+// --- Reset ---
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+// --- Base ---
+
+body {
+    background-color: white;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    padding: 40px 20px;
+    gap: 32px;
+}
+
+h1 {
+    font-size: 1.5rem;
+}
+
+// --- Controls Bar ---
+
+.selection-options {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+
+    select,
+    input[type="text"] {
+        border: 1px solid black;
+        padding: 4px;
+        font-size: 0.9rem;
+    }
+
+    input[type="text"] {
+        width: 60px;
+        text-align: center;
+    }
+}
+
+// --- Grid ---
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(var(--cols, 3), 1fr);
+    gap: 2px;
+    width: 300px;
+    height: 300px;
+}
+
+.cell {
+    border: 1px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    cursor: pointer;
+    user-select: none;
+
+    &[data-value="0"] { background-color: $color-0; }
+    &[data-value="1"] { background-color: $color-1; }
+    &[data-value="2"] { background-color: $color-2; }
+    &[data-value="3"] { background-color: $color-3; }
+    &[data-value="4"] { background-color: $color-4; }
+    &[data-value="5"] { background-color: $color-5; }
+    &[data-value="6"] { background-color: $color-6; }
+    &[data-value="7"] { background-color: $color-7; }
+    &[data-value="8"] { background-color: $color-8; }
+    &[data-value="9"] { background-color: $color-9; }
+
+    &:hover { filter: brightness(0.9); }
+
+    &.cursor {
+        background-color: #333;
+        color: white;
+    }
+}
+
+// --- Reset Button ---
+
+#reset {
+    padding: 4px 10px;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
